@@ -113,3 +113,10 @@ Your support allows me to continue my work, **fight against Internet censorship 
 `USDT (TRC20) or TRON : TDuBY7FpRkaMU1rhQjQa6sqpNdKhmM8Nx3`
 
 `USDT (ERC20) : 0xFAFaf5D1e2e6a11F04e318430ff01031B63A58e1`
+
+Follow the website
+سرور اختصاصی (https://clouddigit.org/dedicated-server/iran/)
+
+سرور v2ray (https://clouddigit.org/vps/v2ray/)
+
+سرور میکروتیک (https://clouddigit.org/vps/mikrotik/)
